@@ -8,7 +8,8 @@
 ### 1. このリポジトリを開くだけ(設定不要)
 
 このリポジトリの `.claude/skills/imozuru` と `.claude/skills/imogui` にスキルを同梱しています。
-Claude Code(デスクトップアプリ、Web / クラウドセッション、CLI)でこのリポジトリを開けば、そのまま `/imozuru` が使えます。
+Claude Code(デスクトップアプリ、Web / クラウドセッション、スマホの Claude アプリ、CLI)でこのリポジトリを開けば、そのまま `/imozuru` が使えます。
+同梱版は upstream の commit `e9088064ea1ad4bd714d65791c9619a1a856e14b`(v3.1.0)をそのままコピーしたものです。
 
 ### 2. パソコンのどのフォルダでも使う(おすすめ)
 
@@ -37,6 +38,11 @@ Claude Code の入力欄で次を実行します。
 /plugin marketplace add MaryCache/imozuru
 /plugin install imozuru@imozuru
 ```
+
+## スマホから使う
+
+- **クラウドセッション**: スマホの Claude アプリでこのリポジトリを選んでセッションを始め、`/imozuru` を打ちます。パソコンは不要です。クラウドの環境は使い終わると消えるため、残したい調査結果はリポジトリにコミットしてもらってください。
+- **パソコンを遠隔操作(Remote Control)**: パソコンで「2.」のセットアップをしたうえで、ターミナルで `claude remote-control` を実行するか Claude デスクトップアプリを開いておくと、スマホの Claude アプリからそのセッションを操作できます。調査結果はパソコンの `~/research/` に残ります。
 
 ## 使い方
 
